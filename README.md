@@ -2,7 +2,7 @@
 
 **Cyber Security Student | CCNA Aspirant | Networking & Python | Open to Internships**
 
-BS Cyber Security student at the **University of Lahore** (October 2026 – expected 2030), based in Lahore, Pakistan. I completed CCNA training at **Corvit Institute** in June 2026 and I am building practical skills in networking, network security and Python.
+BS Cyber Security student at the **University of Lahore** (October 2026 – expected 2030), based in Lahore, Pakistan. I completed CCNA training at **Corvit Institute** in June 2026 and a CEH (Certified Ethical Hacker) course at Corvit Institute, started in August 2026. I am building practical skills in networking, network security and Python.
 
 ## Focus Areas
 
@@ -33,6 +33,7 @@ An interactive browser-based security awareness tool with live password scoring,
 
 - **BS Cyber Security** — University of Lahore, October 2026 – expected 2030
 - **CCNA Training Certificate** — Corvit Institute, June 2026
+- **CEH Training** — Corvit Institute, started August 2026
 
 ## Connect With Me
 
